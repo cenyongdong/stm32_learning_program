@@ -2,7 +2,7 @@
 .\objects\stm32f10x_adc.o: Library\stm32f10x_adc.h
 .\objects\stm32f10x_adc.o: .\start\stm32f10x.h
 .\objects\stm32f10x_adc.o: .\start\core_cm3.h
-.\objects\stm32f10x_adc.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\stm32f10x_adc.o: C:\Users\c\Keil_v5\keil_v5_app\ARM\ARMCC\Bin\..\include\stdint.h
 .\objects\stm32f10x_adc.o: .\start\system_stm32f10x.h
 .\objects\stm32f10x_adc.o: .\Users\stm32f10x_conf.h
 .\objects\stm32f10x_adc.o: .\Library\stm32f10x_adc.h

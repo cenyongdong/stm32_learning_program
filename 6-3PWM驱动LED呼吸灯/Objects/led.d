@@ -1,7 +1,7 @@
 .\objects\led.o: hardware\LED.c
 .\objects\led.o: .\start\stm32f10x.h
 .\objects\led.o: .\start\core_cm3.h
-.\objects\led.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\led.o: C:\Users\c\Keil_v5\keil_v5_app\ARM\ARMCC\Bin\..\include\stdint.h
 .\objects\led.o: .\start\system_stm32f10x.h
 .\objects\led.o: .\user\stm32f10x_conf.h
 .\objects\led.o: .\library\stm32f10x_adc.h

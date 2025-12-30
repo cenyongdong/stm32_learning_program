@@ -1,0 +1,27 @@
+# --- Keil 产生的编译临时文件 ---
+Listings/
+Objects/
+DebugConfig/
+*.bak
+*.dep
+*.__i
+*.crf
+*.o
+*.d
+*.axf
+*.htm
+*.build_log.htm
+*.lnp
+*.map
+*.lst
+*.htm
+*.sct
+*.scvd
+
+# --- Keil 用户界面配置文件（记录你上次开了哪些窗口，不建议提交） ---
+*.uvguix.*
+*.uvgui.*
+
+# --- 其他 ---
+.DS_Store
+Thumbs.db
